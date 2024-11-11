@@ -30,7 +30,7 @@ Propose a classification of discontinued databases to better understand what hap
 
 **Potential Visualization**: Bar Chart
 ## Dataset Description
-913 entries (1 entry per database in JL_DB)
+2355 entries (1 entry per database in JL_DB)
 
 ## Variables included
 * db_id: Unique identifier for the database in the JL_DB  database
